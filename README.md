@@ -4,9 +4,9 @@
 
 ## Dashboard preview
 
-![Desktop dashboard](screenshots/dashboard_desktop.png)
+![Desktop dashboard](dashboard_desktop.png)
 
-[Mobile dashboard preview](screenshots/dashboard_mobile.png)
+[Mobile dashboard preview](dashboard_mobile.png)
 
 ## Contents and generated volumes
 - 150 employees, 8 departments, 5 locations, weekday attendance across 2026 (39,150 rows).
