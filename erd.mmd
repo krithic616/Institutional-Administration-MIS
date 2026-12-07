@@ -1,0 +1,82 @@
+erDiagram
+    DEPARTMENTS ||--o{ EMPLOYEES : organizes
+    EMPLOYEES ||--o{ ATTENDANCE : records
+    EMPLOYEES ||--o{ LEAVE_APPLICATIONS : requests
+    EMPLOYEES ||--o{ LEAVE_APPLICATIONS : approves
+    DEPARTMENTS ||--o{ INWARD_CORRESPONDENCE : receives
+    EMPLOYEES ||--o{ INWARD_CORRESPONDENCE : assigned
+    DEPARTMENTS ||--o{ OUTWARD_CORRESPONDENCE : dispatches
+    EMPLOYEES ||--o{ OUTWARD_CORRESPONDENCE : assigned
+    DEPARTMENTS ||--o{ DOCUMENTS : owns
+    EMPLOYEES ||--o{ DOCUMENTS : maintains
+    DOCUMENTS ||--o{ FILE_MOVEMENTS : moved
+    EMPLOYEES ||--o{ FILE_MOVEMENTS : releases
+    EMPLOYEES ||--o{ FILE_MOVEMENTS : receives
+    DEPARTMENTS ||--o{ ADMINISTRATIVE_TASKS : manages
+    EMPLOYEES ||--o{ ADMINISTRATIVE_TASKS : owns
+    DEPARTMENTS {
+      TEXT department_id PK
+      TEXT department_name
+      TEXT head_employee_id
+      TEXT location
+      TEXT active
+    }
+    EMPLOYEES {
+      TEXT employee_id PK
+      TEXT department_id FK
+      TEXT first_name
+      TEXT last_name
+      TEXT status
+      TEXT location
+    }
+    ATTENDANCE {
+      TEXT attendance_id PK
+      TEXT employee_id FK
+      TEXT date
+      TEXT status
+    }
+    LEAVE_APPLICATIONS {
+      TEXT leave_id PK
+      TEXT employee_id FK
+      TEXT approver_id FK
+      TEXT from_date
+      TEXT to_date
+      INTEGER days
+      TEXT status
+    }
+    INWARD_CORRESPONDENCE {
+      TEXT record_id PK
+      TEXT employee_id FK
+      TEXT department_id FK
+      TEXT due_date
+      TEXT status
+    }
+    OUTWARD_CORRESPONDENCE {
+      TEXT record_id PK
+      TEXT employee_id FK
+      TEXT department_id FK
+      TEXT due_date
+      TEXT status
+    }
+    DOCUMENTS {
+      TEXT document_id PK
+      TEXT department_id FK
+      TEXT owner_id FK
+      TEXT status
+      TEXT due_date
+    }
+    FILE_MOVEMENTS {
+      TEXT movement_id PK
+      TEXT document_id FK
+      TEXT from_employee_id FK
+      TEXT to_employee_id FK
+      TEXT movement_date
+    }
+    ADMINISTRATIVE_TASKS {
+      TEXT task_id PK
+      TEXT department_id FK
+      TEXT owner_id FK
+      TEXT due_date
+      TEXT status
+      INTEGER progress
+    }
