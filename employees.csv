@@ -1,0 +1,151 @@
+﻿employee_id,first_name,last_name,department_id,location,designation,employment_type,join_date,status,email,phone
+EMP0001,Aarav,Iyer,AST,Gauribidanur Field Station,Project Assistant,Contract,2023-07-18,Active,employee001@example.invalid,+91-90000-00001
+EMP0002,Aditi,Nair,INS,Kavalur Observatory,Technical Officer,Contract,2025-03-27,Active,employee002@example.invalid,+91-90000-00002
+EMP0003,Ananya,Sen,COMP,Pune Liaison Office,Research Associate,Contract,2018-05-07,Active,employee003@example.invalid,+91-90000-00003
+EMP0004,Arjun,Thomas,ENG,Hanle Observatory,Office Superintendent,Regular,2019-03-12,Active,employee004@example.invalid,+91-90000-00004
+EMP0005,Dev,Dutta,ADM,Bengaluru Campus,Technical Officer,Contract,2023-09-25,Active,employee005@example.invalid,+91-90000-00005
+EMP0006,Ishita,Reddy,FIN,Gauribidanur Field Station,Administrative Assistant,Contract,2018-08-20,Active,employee006@example.invalid,+91-90000-00006
+EMP0007,Kabir,Chatterjee,LIB,Kavalur Observatory,Library Assistant,Regular,2016-04-03,Active,employee007@example.invalid,+91-90000-00007
+EMP0008,Meera,Kapoor,OBS,Pune Liaison Office,Engineer,Project,2017-09-07,Active,employee008@example.invalid,+91-90000-00008
+EMP0009,Nikhil,Patel,AST,Hanle Observatory,Administrative Assistant,Regular,2024-11-05,Active,employee009@example.invalid,+91-90000-00009
+EMP0010,Priya,Sharma,INS,Bengaluru Campus,Research Associate,Regular,2023-03-17,Active,employee010@example.invalid,+91-90000-00010
+EMP0011,Rohan,Varma,COMP,Gauribidanur Field Station,Library Assistant,Regular,2023-07-13,Active,employee011@example.invalid,+91-90000-00011
+EMP0012,Sana,Khan,ENG,Kavalur Observatory,Technical Officer,Regular,2022-05-26,Active,employee012@example.invalid,+91-90000-00012
+EMP0013,Tara,Pillai,ADM,Pune Liaison Office,Library Assistant,Contract,2016-11-07,Active,employee013@example.invalid,+91-90000-00013
+EMP0014,Vikram,Das,FIN,Hanle Observatory,Project Assistant,Contract,2024-10-13,On Leave,employee014@example.invalid,+91-90000-00014
+EMP0015,Zoya,Menon,LIB,Bengaluru Campus,Scientist,Regular,2025-06-01,Active,employee015@example.invalid,+91-90000-00015
+EMP0016,Ishan,Rao,OBS,Gauribidanur Field Station,Office Superintendent,Contract,2018-06-30,Active,employee016@example.invalid,+91-90000-00016
+EMP0017,Kavya,Singh,AST,Kavalur Observatory,Scientist,Contract,2022-04-15,Active,employee017@example.invalid,+91-90000-00017
+EMP0018,Neel,Kulkarni,INS,Pune Liaison Office,Engineer,Project,2025-02-01,Active,employee018@example.invalid,+91-90000-00018
+EMP0019,Riya,Mishra,COMP,Hanle Observatory,Library Assistant,Regular,2017-10-12,Active,employee019@example.invalid,+91-90000-00019
+EMP0020,Samir,Bose,ENG,Bengaluru Campus,Office Superintendent,Regular,2018-10-16,Active,employee020@example.invalid,+91-90000-00020
+EMP0021,Aarav,Kapoor,ADM,Gauribidanur Field Station,Administrative Assistant,Contract,2021-03-18,Active,employee021@example.invalid,+91-90000-00021
+EMP0022,Aditi,Patel,FIN,Kavalur Observatory,Office Superintendent,Contract,2017-06-21,Active,employee022@example.invalid,+91-90000-00022
+EMP0023,Ananya,Sharma,LIB,Pune Liaison Office,Administrative Assistant,Regular,2022-12-09,Active,employee023@example.invalid,+91-90000-00023
+EMP0024,Arjun,Varma,OBS,Hanle Observatory,Administrative Assistant,Regular,2015-10-04,Active,employee024@example.invalid,+91-90000-00024
+EMP0025,Dev,Khan,AST,Bengaluru Campus,Administrative Assistant,Project,2015-10-18,Active,employee025@example.invalid,+91-90000-00025
+EMP0026,Ishita,Pillai,INS,Gauribidanur Field Station,Office Superintendent,Project,2022-07-03,Active,employee026@example.invalid,+91-90000-00026
+EMP0027,Kabir,Das,COMP,Kavalur Observatory,Library Assistant,Regular,2021-01-17,Active,employee027@example.invalid,+91-90000-00027
+EMP0028,Meera,Menon,ENG,Pune Liaison Office,Technical Officer,Contract,2025-06-28,Active,employee028@example.invalid,+91-90000-00028
+EMP0029,Nikhil,Rao,ADM,Hanle Observatory,Library Assistant,Regular,2023-10-19,Active,employee029@example.invalid,+91-90000-00029
+EMP0030,Priya,Singh,FIN,Bengaluru Campus,Library Assistant,Project,2017-02-18,Active,employee030@example.invalid,+91-90000-00030
+EMP0031,Rohan,Kulkarni,LIB,Gauribidanur Field Station,Research Associate,Regular,2022-05-23,Active,employee031@example.invalid,+91-90000-00031
+EMP0032,Sana,Mishra,OBS,Kavalur Observatory,Scientist,Project,2019-10-01,Active,employee032@example.invalid,+91-90000-00032
+EMP0033,Tara,Bose,AST,Pune Liaison Office,Scientist,Project,2024-09-08,Active,employee033@example.invalid,+91-90000-00033
+EMP0034,Vikram,Iyer,INS,Hanle Observatory,Administrative Assistant,Contract,2022-04-30,Separated,employee034@example.invalid,+91-90000-00034
+EMP0035,Zoya,Nair,COMP,Bengaluru Campus,Research Associate,Regular,2019-07-08,Active,employee035@example.invalid,+91-90000-00035
+EMP0036,Ishan,Sen,ENG,Gauribidanur Field Station,Engineer,Regular,2017-10-15,Active,employee036@example.invalid,+91-90000-00036
+EMP0037,Kavya,Thomas,ADM,Kavalur Observatory,Office Superintendent,Regular,2021-01-05,Active,employee037@example.invalid,+91-90000-00037
+EMP0038,Neel,Dutta,FIN,Pune Liaison Office,Library Assistant,Regular,2019-09-25,Active,employee038@example.invalid,+91-90000-00038
+EMP0039,Riya,Reddy,LIB,Hanle Observatory,Technical Officer,Project,2020-03-09,Active,employee039@example.invalid,+91-90000-00039
+EMP0040,Samir,Chatterjee,OBS,Bengaluru Campus,Office Superintendent,Regular,2019-12-21,Active,employee040@example.invalid,+91-90000-00040
+EMP0041,Aarav,Menon,AST,Gauribidanur Field Station,Research Associate,Regular,2022-04-25,Active,employee041@example.invalid,+91-90000-00041
+EMP0042,Aditi,Rao,INS,Kavalur Observatory,Administrative Assistant,Regular,2025-05-22,Active,employee042@example.invalid,+91-90000-00042
+EMP0043,Ananya,Singh,COMP,Pune Liaison Office,Office Superintendent,Regular,2019-07-23,Active,employee043@example.invalid,+91-90000-00043
+EMP0044,Arjun,Kulkarni,ENG,Hanle Observatory,Library Assistant,Project,2017-05-25,Active,employee044@example.invalid,+91-90000-00044
+EMP0045,Dev,Mishra,ADM,Bengaluru Campus,Scientist,Regular,2016-11-05,Active,employee045@example.invalid,+91-90000-00045
+EMP0046,Ishita,Bose,FIN,Gauribidanur Field Station,Scientist,Regular,2019-05-19,Active,employee046@example.invalid,+91-90000-00046
+EMP0047,Kabir,Iyer,LIB,Kavalur Observatory,Project Assistant,Project,2018-03-14,Active,employee047@example.invalid,+91-90000-00047
+EMP0048,Meera,Nair,OBS,Pune Liaison Office,Scientist,Contract,2023-03-12,Separated,employee048@example.invalid,+91-90000-00048
+EMP0049,Nikhil,Sen,AST,Hanle Observatory,Library Assistant,Regular,2017-02-16,Active,employee049@example.invalid,+91-90000-00049
+EMP0050,Priya,Thomas,INS,Bengaluru Campus,Project Assistant,Regular,2015-08-28,Active,employee050@example.invalid,+91-90000-00050
+EMP0051,Rohan,Dutta,COMP,Gauribidanur Field Station,Administrative Assistant,Contract,2018-07-08,Active,employee051@example.invalid,+91-90000-00051
+EMP0052,Sana,Reddy,ENG,Kavalur Observatory,Administrative Assistant,Regular,2021-07-20,Active,employee052@example.invalid,+91-90000-00052
+EMP0053,Tara,Chatterjee,ADM,Pune Liaison Office,Library Assistant,Contract,2025-04-23,Active,employee053@example.invalid,+91-90000-00053
+EMP0054,Vikram,Kapoor,FIN,Hanle Observatory,Technical Officer,Regular,2020-09-11,Active,employee054@example.invalid,+91-90000-00054
+EMP0055,Zoya,Patel,LIB,Bengaluru Campus,Research Associate,Regular,2015-10-08,Active,employee055@example.invalid,+91-90000-00055
+EMP0056,Ishan,Sharma,OBS,Gauribidanur Field Station,Research Associate,Contract,2024-08-31,Active,employee056@example.invalid,+91-90000-00056
+EMP0057,Kavya,Varma,AST,Kavalur Observatory,Office Superintendent,Project,2016-05-06,Active,employee057@example.invalid,+91-90000-00057
+EMP0058,Neel,Khan,INS,Pune Liaison Office,Office Superintendent,Contract,2021-09-01,Active,employee058@example.invalid,+91-90000-00058
+EMP0059,Riya,Pillai,COMP,Hanle Observatory,Administrative Assistant,Contract,2015-12-02,Active,employee059@example.invalid,+91-90000-00059
+EMP0060,Samir,Das,ENG,Bengaluru Campus,Scientist,Contract,2021-07-18,Active,employee060@example.invalid,+91-90000-00060
+EMP0061,Aarav,Nair,ADM,Gauribidanur Field Station,Engineer,Project,2017-04-16,Active,employee061@example.invalid,+91-90000-00061
+EMP0062,Aditi,Sen,FIN,Kavalur Observatory,Engineer,Regular,2017-12-23,Active,employee062@example.invalid,+91-90000-00062
+EMP0063,Ananya,Thomas,LIB,Pune Liaison Office,Scientist,Regular,2022-07-14,Active,employee063@example.invalid,+91-90000-00063
+EMP0064,Arjun,Dutta,OBS,Hanle Observatory,Project Assistant,Project,2018-07-19,Active,employee064@example.invalid,+91-90000-00064
+EMP0065,Dev,Reddy,AST,Bengaluru Campus,Research Associate,Regular,2020-02-21,Active,employee065@example.invalid,+91-90000-00065
+EMP0066,Ishita,Chatterjee,INS,Gauribidanur Field Station,Research Associate,Regular,2021-01-11,Separated,employee066@example.invalid,+91-90000-00066
+EMP0067,Kabir,Kapoor,COMP,Kavalur Observatory,Office Superintendent,Contract,2017-12-22,Active,employee067@example.invalid,+91-90000-00067
+EMP0068,Meera,Patel,ENG,Pune Liaison Office,Technical Officer,Project,2024-11-17,Active,employee068@example.invalid,+91-90000-00068
+EMP0069,Nikhil,Sharma,ADM,Hanle Observatory,Research Associate,Regular,2019-02-22,Active,employee069@example.invalid,+91-90000-00069
+EMP0070,Priya,Varma,FIN,Bengaluru Campus,Project Assistant,Regular,2019-11-30,Active,employee070@example.invalid,+91-90000-00070
+EMP0071,Rohan,Khan,LIB,Gauribidanur Field Station,Project Assistant,Contract,2024-01-19,Active,employee071@example.invalid,+91-90000-00071
+EMP0072,Sana,Pillai,OBS,Kavalur Observatory,Administrative Assistant,Contract,2024-02-29,Active,employee072@example.invalid,+91-90000-00072
+EMP0073,Tara,Das,AST,Pune Liaison Office,Project Assistant,Contract,2016-02-29,Active,employee073@example.invalid,+91-90000-00073
+EMP0074,Vikram,Menon,INS,Hanle Observatory,Technical Officer,Project,2016-04-17,Active,employee074@example.invalid,+91-90000-00074
+EMP0075,Zoya,Rao,COMP,Bengaluru Campus,Research Associate,Contract,2021-03-16,Active,employee075@example.invalid,+91-90000-00075
+EMP0076,Ishan,Singh,ENG,Gauribidanur Field Station,Technical Officer,Project,2018-02-28,On Leave,employee076@example.invalid,+91-90000-00076
+EMP0077,Kavya,Kulkarni,ADM,Kavalur Observatory,Office Superintendent,Contract,2018-11-05,Active,employee077@example.invalid,+91-90000-00077
+EMP0078,Neel,Mishra,FIN,Pune Liaison Office,Office Superintendent,Contract,2022-02-10,Active,employee078@example.invalid,+91-90000-00078
+EMP0079,Riya,Bose,LIB,Hanle Observatory,Project Assistant,Contract,2020-06-24,Active,employee079@example.invalid,+91-90000-00079
+EMP0080,Samir,Iyer,OBS,Bengaluru Campus,Project Assistant,Regular,2016-01-14,Active,employee080@example.invalid,+91-90000-00080
+EMP0081,Aarav,Patel,AST,Gauribidanur Field Station,Scientist,Project,2015-06-30,Active,employee081@example.invalid,+91-90000-00081
+EMP0082,Aditi,Sharma,INS,Kavalur Observatory,Administrative Assistant,Project,2023-08-25,Active,employee082@example.invalid,+91-90000-00082
+EMP0083,Ananya,Varma,COMP,Pune Liaison Office,Technical Officer,Contract,2017-12-08,Active,employee083@example.invalid,+91-90000-00083
+EMP0084,Arjun,Khan,ENG,Hanle Observatory,Technical Officer,Contract,2019-12-15,Active,employee084@example.invalid,+91-90000-00084
+EMP0085,Dev,Pillai,ADM,Bengaluru Campus,Scientist,Contract,2015-02-09,Active,employee085@example.invalid,+91-90000-00085
+EMP0086,Ishita,Das,FIN,Gauribidanur Field Station,Research Associate,Regular,2025-08-06,Active,employee086@example.invalid,+91-90000-00086
+EMP0087,Kabir,Menon,LIB,Kavalur Observatory,Technical Officer,Contract,2015-05-28,Active,employee087@example.invalid,+91-90000-00087
+EMP0088,Meera,Rao,OBS,Pune Liaison Office,Engineer,Contract,2021-03-13,Active,employee088@example.invalid,+91-90000-00088
+EMP0089,Nikhil,Singh,AST,Hanle Observatory,Technical Officer,Project,2016-06-06,Active,employee089@example.invalid,+91-90000-00089
+EMP0090,Priya,Kulkarni,INS,Bengaluru Campus,Administrative Assistant,Project,2019-02-02,Active,employee090@example.invalid,+91-90000-00090
+EMP0091,Rohan,Mishra,COMP,Gauribidanur Field Station,Administrative Assistant,Project,2017-05-10,On Leave,employee091@example.invalid,+91-90000-00091
+EMP0092,Sana,Bose,ENG,Kavalur Observatory,Office Superintendent,Contract,2016-02-26,Active,employee092@example.invalid,+91-90000-00092
+EMP0093,Tara,Iyer,ADM,Pune Liaison Office,Engineer,Contract,2024-11-30,Active,employee093@example.invalid,+91-90000-00093
+EMP0094,Vikram,Nair,FIN,Hanle Observatory,Scientist,Contract,2023-05-28,Active,employee094@example.invalid,+91-90000-00094
+EMP0095,Zoya,Sen,LIB,Bengaluru Campus,Technical Officer,Regular,2024-09-11,Active,employee095@example.invalid,+91-90000-00095
+EMP0096,Ishan,Thomas,OBS,Gauribidanur Field Station,Technical Officer,Regular,2024-11-19,Active,employee096@example.invalid,+91-90000-00096
+EMP0097,Kavya,Dutta,AST,Kavalur Observatory,Scientist,Regular,2017-01-04,Active,employee097@example.invalid,+91-90000-00097
+EMP0098,Neel,Reddy,INS,Pune Liaison Office,Engineer,Project,2023-12-30,Active,employee098@example.invalid,+91-90000-00098
+EMP0099,Riya,Chatterjee,COMP,Hanle Observatory,Office Superintendent,Project,2016-10-14,Separated,employee099@example.invalid,+91-90000-00099
+EMP0100,Samir,Kapoor,ENG,Bengaluru Campus,Research Associate,Project,2024-10-12,Active,employee100@example.invalid,+91-90000-00100
+EMP0101,Aarav,Rao,ADM,Gauribidanur Field Station,Administrative Assistant,Project,2017-06-30,Active,employee101@example.invalid,+91-90000-00101
+EMP0102,Aditi,Singh,FIN,Kavalur Observatory,Office Superintendent,Project,2018-12-03,Active,employee102@example.invalid,+91-90000-00102
+EMP0103,Ananya,Kulkarni,LIB,Pune Liaison Office,Project Assistant,Regular,2017-07-02,Active,employee103@example.invalid,+91-90000-00103
+EMP0104,Arjun,Mishra,OBS,Hanle Observatory,Administrative Assistant,Contract,2017-03-02,Active,employee104@example.invalid,+91-90000-00104
+EMP0105,Dev,Bose,AST,Bengaluru Campus,Scientist,Project,2018-02-15,Active,employee105@example.invalid,+91-90000-00105
+EMP0106,Ishita,Iyer,INS,Gauribidanur Field Station,Research Associate,Project,2018-12-09,Active,employee106@example.invalid,+91-90000-00106
+EMP0107,Kabir,Nair,COMP,Kavalur Observatory,Scientist,Contract,2024-06-17,Active,employee107@example.invalid,+91-90000-00107
+EMP0108,Meera,Sen,ENG,Pune Liaison Office,Engineer,Regular,2016-04-17,Active,employee108@example.invalid,+91-90000-00108
+EMP0109,Nikhil,Thomas,ADM,Hanle Observatory,Project Assistant,Regular,2021-07-06,Active,employee109@example.invalid,+91-90000-00109
+EMP0110,Priya,Dutta,FIN,Bengaluru Campus,Project Assistant,Regular,2016-03-20,Active,employee110@example.invalid,+91-90000-00110
+EMP0111,Rohan,Reddy,LIB,Gauribidanur Field Station,Scientist,Project,2023-03-04,On Leave,employee111@example.invalid,+91-90000-00111
+EMP0112,Sana,Chatterjee,OBS,Kavalur Observatory,Engineer,Project,2021-10-19,Active,employee112@example.invalid,+91-90000-00112
+EMP0113,Tara,Kapoor,AST,Pune Liaison Office,Research Associate,Project,2025-02-01,Active,employee113@example.invalid,+91-90000-00113
+EMP0114,Vikram,Patel,INS,Hanle Observatory,Office Superintendent,Project,2015-07-01,Active,employee114@example.invalid,+91-90000-00114
+EMP0115,Zoya,Sharma,COMP,Bengaluru Campus,Scientist,Regular,2020-10-30,Active,employee115@example.invalid,+91-90000-00115
+EMP0116,Ishan,Varma,ENG,Gauribidanur Field Station,Office Superintendent,Project,2019-11-02,Active,employee116@example.invalid,+91-90000-00116
+EMP0117,Kavya,Khan,ADM,Kavalur Observatory,Research Associate,Contract,2025-04-29,Active,employee117@example.invalid,+91-90000-00117
+EMP0118,Neel,Pillai,FIN,Pune Liaison Office,Engineer,Contract,2018-07-09,Active,employee118@example.invalid,+91-90000-00118
+EMP0119,Riya,Das,LIB,Hanle Observatory,Research Associate,Contract,2025-02-03,Active,employee119@example.invalid,+91-90000-00119
+EMP0120,Samir,Menon,OBS,Bengaluru Campus,Project Assistant,Contract,2018-06-20,Active,employee120@example.invalid,+91-90000-00120
+EMP0121,Aarav,Sen,AST,Gauribidanur Field Station,Scientist,Project,2019-07-07,On Leave,employee121@example.invalid,+91-90000-00121
+EMP0122,Aditi,Thomas,INS,Kavalur Observatory,Project Assistant,Contract,2016-06-05,Active,employee122@example.invalid,+91-90000-00122
+EMP0123,Ananya,Dutta,COMP,Pune Liaison Office,Office Superintendent,Project,2022-06-16,Active,employee123@example.invalid,+91-90000-00123
+EMP0124,Arjun,Reddy,ENG,Hanle Observatory,Scientist,Contract,2023-05-23,Active,employee124@example.invalid,+91-90000-00124
+EMP0125,Dev,Chatterjee,ADM,Bengaluru Campus,Technical Officer,Contract,2021-05-20,Active,employee125@example.invalid,+91-90000-00125
+EMP0126,Ishita,Kapoor,FIN,Gauribidanur Field Station,Project Assistant,Project,2021-02-22,Active,employee126@example.invalid,+91-90000-00126
+EMP0127,Kabir,Patel,LIB,Kavalur Observatory,Administrative Assistant,Project,2018-03-21,Active,employee127@example.invalid,+91-90000-00127
+EMP0128,Meera,Sharma,OBS,Pune Liaison Office,Office Superintendent,Project,2023-10-24,Active,employee128@example.invalid,+91-90000-00128
+EMP0129,Nikhil,Varma,AST,Hanle Observatory,Engineer,Project,2019-12-15,Active,employee129@example.invalid,+91-90000-00129
+EMP0130,Priya,Khan,INS,Bengaluru Campus,Library Assistant,Contract,2017-05-25,Active,employee130@example.invalid,+91-90000-00130
+EMP0131,Rohan,Pillai,COMP,Gauribidanur Field Station,Library Assistant,Contract,2016-11-26,Active,employee131@example.invalid,+91-90000-00131
+EMP0132,Sana,Das,ENG,Kavalur Observatory,Research Associate,Project,2020-10-12,Active,employee132@example.invalid,+91-90000-00132
+EMP0133,Tara,Menon,ADM,Pune Liaison Office,Engineer,Regular,2024-03-06,Active,employee133@example.invalid,+91-90000-00133
+EMP0134,Vikram,Rao,FIN,Hanle Observatory,Office Superintendent,Contract,2018-06-25,Separated,employee134@example.invalid,+91-90000-00134
+EMP0135,Zoya,Singh,LIB,Bengaluru Campus,Office Superintendent,Regular,2016-08-26,Active,employee135@example.invalid,+91-90000-00135
+EMP0136,Ishan,Kulkarni,OBS,Gauribidanur Field Station,Administrative Assistant,Regular,2017-09-29,Active,employee136@example.invalid,+91-90000-00136
+EMP0137,Kavya,Mishra,AST,Kavalur Observatory,Library Assistant,Contract,2024-07-12,Active,employee137@example.invalid,+91-90000-00137
+EMP0138,Neel,Bose,INS,Pune Liaison Office,Research Associate,Project,2019-08-25,Active,employee138@example.invalid,+91-90000-00138
+EMP0139,Riya,Iyer,COMP,Hanle Observatory,Office Superintendent,Contract,2022-10-23,Active,employee139@example.invalid,+91-90000-00139
+EMP0140,Samir,Nair,ENG,Bengaluru Campus,Scientist,Project,2019-06-25,Active,employee140@example.invalid,+91-90000-00140
+EMP0141,Aarav,Sharma,ADM,Gauribidanur Field Station,Office Superintendent,Regular,2022-05-11,Active,employee141@example.invalid,+91-90000-00141
+EMP0142,Aditi,Varma,FIN,Kavalur Observatory,Administrative Assistant,Regular,2023-09-24,Active,employee142@example.invalid,+91-90000-00142
+EMP0143,Ananya,Khan,LIB,Pune Liaison Office,Scientist,Regular,2016-12-21,Active,employee143@example.invalid,+91-90000-00143
+EMP0144,Arjun,Pillai,OBS,Hanle Observatory,Library Assistant,Regular,2021-04-02,Active,employee144@example.invalid,+91-90000-00144
+EMP0145,Dev,Das,AST,Bengaluru Campus,Office Superintendent,Regular,2020-02-13,Active,employee145@example.invalid,+91-90000-00145
+EMP0146,Ishita,Menon,INS,Gauribidanur Field Station,Technical Officer,Project,2022-06-27,Active,employee146@example.invalid,+91-90000-00146
+EMP0147,Kabir,Rao,COMP,Kavalur Observatory,Engineer,Project,2021-11-14,Active,employee147@example.invalid,+91-90000-00147
+EMP0148,Meera,Singh,ENG,Pune Liaison Office,Scientist,Contract,2020-01-01,Active,employee148@example.invalid,+91-90000-00148
+EMP0149,Nikhil,Kulkarni,ADM,Hanle Observatory,Technical Officer,Contract,2024-08-29,Active,employee149@example.invalid,+91-90000-00149
+EMP0150,Priya,Mishra,FIN,Bengaluru Campus,Library Assistant,Project,2017-11-27,Active,employee150@example.invalid,+91-90000-00150

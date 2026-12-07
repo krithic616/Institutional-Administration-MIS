@@ -1,0 +1,9 @@
+﻿department_id,department_name,head_employee_id,location,active
+AST,Astronomy,EMP0001,Bengaluru Campus,Yes
+INS,Instrumentation,EMP0011,Kavalur Observatory,Yes
+COMP,Computing & Data,EMP0021,Hanle Observatory,Yes
+ENG,Engineering Services,EMP0031,Gauribidanur Field Station,Yes
+ADM,Administration,EMP0041,Pune Liaison Office,Yes
+FIN,Finance,EMP0051,Bengaluru Campus,Yes
+LIB,Library & Information,EMP0061,Kavalur Observatory,Yes
+OBS,Observatory Operations,EMP0071,Hanle Observatory,Yes

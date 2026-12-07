@@ -1,0 +1,301 @@
+﻿document_id,title,document_type,department_id,owner_id,created_date,due_date,status,confidentiality,file_reference
+DOC00001,Vendor invoice query — file 001,Memo,FIN,EMP0006,2026-03-19,2026-04-01,In Review,Internal,FIN/2026/0001
+DOC00002,Meeting invitation — file 002,Circular,COMP,EMP0011,2026-05-20,2026-06-16,In Review,Internal,COMP/2026/0002
+DOC00003,Facilities maintenance — file 003,Report,OBS,EMP0016,2026-10-17,2026-11-04,In Review,Internal,OBS/2026/0003
+DOC00004,Policy clarification — file 004,Agreement,ADM,EMP0021,2026-01-11,2026-02-06,Pending,Internal,ADM/2026/0004
+DOC00005,Archive retrieval request — file 005,Minutes,INS,EMP0026,2026-10-21,2026-11-05,Filed,Internal,INS/2026/0005
+DOC00006,Policy clarification — file 006,Office Order,LIB,EMP0031,2026-01-13,2026-01-18,Pending,Internal,LIB/2026/0006
+DOC00007,Research data access request — file 007,Memo,ENG,EMP0036,2026-05-31,2026-06-10,Pending,Internal,ENG/2026/0007
+DOC00008,Facilities maintenance — file 008,Circular,AST,EMP0041,2026-08-20,2026-08-22,Filed,Internal,AST/2026/0008
+DOC00009,Meeting invitation — file 009,Report,FIN,EMP0046,2026-02-05,2026-02-17,Archived,Internal,FIN/2026/0009
+DOC00010,Meeting invitation — file 010,Agreement,COMP,EMP0051,2026-02-03,2026-02-28,Filed,Internal,COMP/2026/0010
+DOC00011,Meeting invitation — file 011,Minutes,OBS,EMP0056,2026-02-26,2026-03-14,In Review,Internal,OBS/2026/0011
+DOC00012,Policy clarification — file 012,Office Order,ADM,EMP0061,2026-08-29,2026-09-27,In Review,Internal,ADM/2026/0012
+DOC00013,Meeting invitation — file 013,Memo,INS,EMP0066,2026-02-12,2026-03-06,Filed,Internal,INS/2026/0013
+DOC00014,Publication dispatch — file 014,Circular,LIB,EMP0071,2026-11-26,2026-12-19,In Review,Internal,LIB/2026/0014
+DOC00015,Archive retrieval request — file 015,Report,ENG,EMP0076,2026-07-13,2026-07-27,Filed,Internal,ENG/2026/0015
+DOC00016,Conference participation approval — file 016,Agreement,AST,EMP0081,2026-01-26,2026-02-25,In Review,Internal,AST/2026/0016
+DOC00017,Vendor invoice query — file 017,Minutes,FIN,EMP0086,2026-11-11,2026-12-11,Filed,Internal,FIN/2026/0017
+DOC00018,Vendor invoice query — file 018,Office Order,COMP,EMP0091,2026-04-30,2026-05-14,Pending,Internal,COMP/2026/0018
+DOC00019,Policy clarification — file 019,Memo,OBS,EMP0096,2026-07-11,2026-07-19,Filed,Internal,OBS/2026/0019
+DOC00020,Equipment service request — file 020,Circular,ADM,EMP0101,2026-04-19,2026-04-22,Archived,Internal,ADM/2026/0020
+DOC00021,Conference participation approval — file 021,Report,INS,EMP0106,2026-03-03,2026-03-25,In Review,Internal,INS/2026/0021
+DOC00022,Archive retrieval request — file 022,Agreement,LIB,EMP0111,2026-07-20,2026-08-14,In Review,Internal,LIB/2026/0022
+DOC00023,Research data access request — file 023,Minutes,ENG,EMP0116,2026-08-17,2026-09-04,Filed,Internal,ENG/2026/0023
+DOC00024,Vendor invoice query — file 024,Office Order,AST,EMP0121,2026-05-08,2026-05-31,Pending,Internal,AST/2026/0024
+DOC00025,Archive retrieval request — file 025,Memo,FIN,EMP0126,2026-04-29,2026-05-04,Filed,Internal,FIN/2026/0025
+DOC00026,Archive retrieval request — file 026,Circular,COMP,EMP0131,2026-06-22,2026-07-11,Filed,Internal,COMP/2026/0026
+DOC00027,Publication dispatch — file 027,Report,OBS,EMP0136,2026-02-09,2026-03-09,Archived,Internal,OBS/2026/0027
+DOC00028,Equipment service request — file 028,Agreement,ADM,EMP0141,2026-01-19,2026-01-31,In Review,Internal,ADM/2026/0028
+DOC00029,Publication dispatch — file 029,Minutes,INS,EMP0146,2026-04-21,2026-05-21,Archived,Internal,INS/2026/0029
+DOC00030,Policy clarification — file 030,Office Order,AST,EMP0001,2026-02-18,2026-03-15,Filed,Internal,AST/2026/0030
+DOC00031,Archive retrieval request — file 031,Memo,FIN,EMP0006,2026-01-21,2026-01-26,Filed,Internal,FIN/2026/0031
+DOC00032,Facilities maintenance — file 032,Circular,COMP,EMP0011,2026-06-27,2026-07-15,In Review,Internal,COMP/2026/0032
+DOC00033,Conference participation approval — file 033,Report,OBS,EMP0016,2026-06-01,2026-06-05,Pending,Internal,OBS/2026/0033
+DOC00034,Research data access request — file 034,Agreement,ADM,EMP0021,2026-05-05,2026-05-25,In Review,Internal,ADM/2026/0034
+DOC00035,Research data access request — file 035,Minutes,INS,EMP0026,2026-01-06,2026-02-05,Archived,Internal,INS/2026/0035
+DOC00036,Conference participation approval — file 036,Office Order,LIB,EMP0031,2026-02-09,2026-03-08,Filed,Internal,LIB/2026/0036
+DOC00037,Conference participation approval — file 037,Memo,ENG,EMP0036,2026-10-23,2026-11-06,Pending,Internal,ENG/2026/0037
+DOC00038,Archive retrieval request — file 038,Circular,AST,EMP0041,2026-06-09,2026-07-04,Archived,Internal,AST/2026/0038
+DOC00039,Policy clarification — file 039,Report,FIN,EMP0046,2026-02-28,2026-03-02,Filed,Internal,FIN/2026/0039
+DOC00040,Vendor invoice query — file 040,Agreement,COMP,EMP0051,2026-05-15,2026-05-24,Pending,Internal,COMP/2026/0040
+DOC00041,Facilities maintenance — file 041,Minutes,OBS,EMP0056,2026-07-25,2026-08-22,Filed,Internal,OBS/2026/0041
+DOC00042,Travel settlement query — file 042,Office Order,ADM,EMP0061,2026-04-06,2026-04-16,Filed,Internal,ADM/2026/0042
+DOC00043,Facilities maintenance — file 043,Memo,INS,EMP0066,2026-03-15,2026-04-06,Filed,Internal,INS/2026/0043
+DOC00044,Conference participation approval — file 044,Circular,LIB,EMP0071,2026-04-06,2026-04-26,Archived,Internal,LIB/2026/0044
+DOC00045,Conference participation approval — file 045,Report,ENG,EMP0076,2026-07-11,2026-07-20,In Review,Internal,ENG/2026/0045
+DOC00046,Facilities maintenance — file 046,Agreement,AST,EMP0081,2026-01-22,2026-02-17,Pending,Internal,AST/2026/0046
+DOC00047,Vendor invoice query — file 047,Minutes,FIN,EMP0086,2026-01-16,2026-02-06,In Review,Internal,FIN/2026/0047
+DOC00048,Policy clarification — file 048,Office Order,COMP,EMP0091,2026-07-22,2026-07-24,Pending,Internal,COMP/2026/0048
+DOC00049,Research data access request — file 049,Memo,OBS,EMP0096,2026-07-08,2026-08-01,Filed,Internal,OBS/2026/0049
+DOC00050,Equipment service request — file 050,Circular,ADM,EMP0101,2026-03-05,2026-04-04,Filed,Internal,ADM/2026/0050
+DOC00051,Publication dispatch — file 051,Report,INS,EMP0106,2026-11-15,2026-11-30,Archived,Internal,INS/2026/0051
+DOC00052,Conference participation approval — file 052,Agreement,LIB,EMP0111,2026-09-03,2026-09-14,Filed,Internal,LIB/2026/0052
+DOC00053,Vendor invoice query — file 053,Minutes,ENG,EMP0116,2026-11-08,2026-12-04,Filed,Internal,ENG/2026/0053
+DOC00054,Equipment service request — file 054,Office Order,AST,EMP0121,2026-09-18,2026-10-01,Filed,Internal,AST/2026/0054
+DOC00055,Equipment service request — file 055,Memo,FIN,EMP0126,2026-06-09,2026-07-06,Filed,Internal,FIN/2026/0055
+DOC00056,Vendor invoice query — file 056,Circular,COMP,EMP0131,2026-11-23,2026-11-25,Filed,Internal,COMP/2026/0056
+DOC00057,Equipment service request — file 057,Report,OBS,EMP0136,2026-04-29,2026-05-02,Archived,Internal,OBS/2026/0057
+DOC00058,Vendor invoice query — file 058,Agreement,ADM,EMP0141,2026-05-18,2026-06-17,Filed,Internal,ADM/2026/0058
+DOC00059,Meeting invitation — file 059,Minutes,INS,EMP0146,2026-08-29,2026-09-15,Filed,Internal,INS/2026/0059
+DOC00060,Research data access request — file 060,Office Order,AST,EMP0001,2026-08-26,2026-09-19,Archived,Internal,AST/2026/0060
+DOC00061,Meeting invitation — file 061,Memo,FIN,EMP0006,2026-11-21,2026-12-02,Filed,Internal,FIN/2026/0061
+DOC00062,Facilities maintenance — file 062,Circular,COMP,EMP0011,2026-03-16,2026-04-10,Filed,Internal,COMP/2026/0062
+DOC00063,Research data access request — file 063,Report,OBS,EMP0016,2026-11-13,2026-12-04,In Review,Internal,OBS/2026/0063
+DOC00064,Archive retrieval request — file 064,Agreement,ADM,EMP0021,2026-06-23,2026-07-18,Pending,Internal,ADM/2026/0064
+DOC00065,Research data access request — file 065,Minutes,INS,EMP0026,2026-11-04,2026-11-09,Filed,Internal,INS/2026/0065
+DOC00066,Equipment service request — file 066,Office Order,LIB,EMP0031,2026-08-27,2026-09-24,Filed,Internal,LIB/2026/0066
+DOC00067,Research data access request — file 067,Memo,ENG,EMP0036,2026-08-08,2026-08-15,Filed,Internal,ENG/2026/0067
+DOC00068,Meeting invitation — file 068,Circular,AST,EMP0041,2026-08-23,2026-09-09,Filed,Internal,AST/2026/0068
+DOC00069,Conference participation approval — file 069,Report,FIN,EMP0046,2026-08-19,2026-09-16,Filed,Internal,FIN/2026/0069
+DOC00070,Policy clarification — file 070,Agreement,COMP,EMP0051,2026-06-29,2026-07-07,In Review,Internal,COMP/2026/0070
+DOC00071,Equipment service request — file 071,Minutes,OBS,EMP0056,2026-01-17,2026-02-04,Pending,Internal,OBS/2026/0071
+DOC00072,Facilities maintenance — file 072,Office Order,ADM,EMP0061,2026-06-06,2026-06-24,In Review,Internal,ADM/2026/0072
+DOC00073,Meeting invitation — file 073,Memo,INS,EMP0066,2026-01-03,2026-01-25,Filed,Internal,INS/2026/0073
+DOC00074,Facilities maintenance — file 074,Circular,LIB,EMP0071,2026-02-15,2026-03-16,Archived,Internal,LIB/2026/0074
+DOC00075,Publication dispatch — file 075,Report,ENG,EMP0076,2026-10-24,2026-11-08,Archived,Internal,ENG/2026/0075
+DOC00076,Archive retrieval request — file 076,Agreement,AST,EMP0081,2026-04-10,2026-04-24,In Review,Internal,AST/2026/0076
+DOC00077,Travel settlement query — file 077,Minutes,FIN,EMP0086,2026-06-01,2026-06-13,Filed,Internal,FIN/2026/0077
+DOC00078,Conference participation approval — file 078,Office Order,COMP,EMP0091,2026-11-07,2026-11-30,Archived,Internal,COMP/2026/0078
+DOC00079,Research data access request — file 079,Memo,OBS,EMP0096,2026-05-01,2026-05-12,In Review,Internal,OBS/2026/0079
+DOC00080,Publication dispatch — file 080,Circular,ADM,EMP0101,2026-02-17,2026-03-14,Filed,Internal,ADM/2026/0080
+DOC00081,Research data access request — file 081,Report,INS,EMP0106,2026-07-08,2026-07-20,Pending,Internal,INS/2026/0081
+DOC00082,Archive retrieval request — file 082,Agreement,LIB,EMP0111,2026-12-04,2026-12-09,Archived,Internal,LIB/2026/0082
+DOC00083,Travel settlement query — file 083,Minutes,ENG,EMP0116,2026-04-13,2026-05-01,Pending,Internal,ENG/2026/0083
+DOC00084,Research data access request — file 084,Office Order,AST,EMP0121,2026-04-04,2026-04-25,Filed,Internal,AST/2026/0084
+DOC00085,Research data access request — file 085,Memo,FIN,EMP0126,2026-08-22,2026-09-12,Archived,Internal,FIN/2026/0085
+DOC00086,Travel settlement query — file 086,Circular,COMP,EMP0131,2026-07-24,2026-08-19,Archived,Internal,COMP/2026/0086
+DOC00087,Travel settlement query — file 087,Report,OBS,EMP0136,2026-10-19,2026-11-11,In Review,Internal,OBS/2026/0087
+DOC00088,Policy clarification — file 088,Agreement,ADM,EMP0141,2026-01-11,2026-01-16,In Review,Internal,ADM/2026/0088
+DOC00089,Facilities maintenance — file 089,Minutes,INS,EMP0146,2026-03-25,2026-04-01,Filed,Internal,INS/2026/0089
+DOC00090,Vendor invoice query — file 090,Office Order,AST,EMP0001,2026-03-08,2026-03-13,Filed,Internal,AST/2026/0090
+DOC00091,Equipment service request — file 091,Memo,FIN,EMP0006,2026-06-19,2026-06-28,Archived,Internal,FIN/2026/0091
+DOC00092,Facilities maintenance — file 092,Circular,COMP,EMP0011,2026-05-21,2026-06-20,Filed,Internal,COMP/2026/0092
+DOC00093,Vendor invoice query — file 093,Report,OBS,EMP0016,2026-01-01,2026-01-30,In Review,Internal,OBS/2026/0093
+DOC00094,Conference participation approval — file 094,Agreement,ADM,EMP0021,2026-02-15,2026-03-16,Filed,Internal,ADM/2026/0094
+DOC00095,Policy clarification — file 095,Minutes,INS,EMP0026,2026-03-31,2026-04-12,In Review,Internal,INS/2026/0095
+DOC00096,Meeting invitation — file 096,Office Order,LIB,EMP0031,2026-08-20,2026-09-18,In Review,Internal,LIB/2026/0096
+DOC00097,Archive retrieval request — file 097,Memo,ENG,EMP0036,2026-07-30,2026-08-04,Filed,Internal,ENG/2026/0097
+DOC00098,Equipment service request — file 098,Circular,AST,EMP0041,2026-04-08,2026-05-02,Filed,Internal,AST/2026/0098
+DOC00099,Policy clarification — file 099,Report,FIN,EMP0046,2026-02-06,2026-02-26,Filed,Internal,FIN/2026/0099
+DOC00100,Archive retrieval request — file 100,Agreement,COMP,EMP0051,2026-04-21,2026-04-29,In Review,Internal,COMP/2026/0100
+DOC00101,Publication dispatch — file 101,Minutes,OBS,EMP0056,2026-09-07,2026-10-03,Filed,Internal,OBS/2026/0101
+DOC00102,Publication dispatch — file 102,Office Order,ADM,EMP0061,2026-09-15,2026-10-06,Pending,Internal,ADM/2026/0102
+DOC00103,Policy clarification — file 103,Memo,INS,EMP0066,2026-07-17,2026-07-22,Filed,Internal,INS/2026/0103
+DOC00104,Facilities maintenance — file 104,Circular,LIB,EMP0071,2026-07-04,2026-07-09,Archived,Internal,LIB/2026/0104
+DOC00105,Conference participation approval — file 105,Report,ENG,EMP0076,2026-11-01,2026-11-08,Filed,Internal,ENG/2026/0105
+DOC00106,Policy clarification — file 106,Agreement,AST,EMP0081,2026-01-04,2026-01-07,Pending,Internal,AST/2026/0106
+DOC00107,Facilities maintenance — file 107,Minutes,FIN,EMP0086,2026-11-06,2026-11-09,Filed,Internal,FIN/2026/0107
+DOC00108,Research data access request — file 108,Office Order,COMP,EMP0091,2026-02-13,2026-03-03,Archived,Internal,COMP/2026/0108
+DOC00109,Equipment service request — file 109,Memo,OBS,EMP0096,2026-07-31,2026-08-15,Archived,Internal,OBS/2026/0109
+DOC00110,Conference participation approval — file 110,Circular,ADM,EMP0101,2026-07-29,2026-08-12,Pending,Internal,ADM/2026/0110
+DOC00111,Equipment service request — file 111,Report,INS,EMP0106,2026-01-04,2026-02-02,Filed,Internal,INS/2026/0111
+DOC00112,Facilities maintenance — file 112,Agreement,LIB,EMP0111,2026-02-11,2026-02-15,Pending,Internal,LIB/2026/0112
+DOC00113,Travel settlement query — file 113,Minutes,ENG,EMP0116,2026-07-07,2026-07-12,Pending,Internal,ENG/2026/0113
+DOC00114,Archive retrieval request — file 114,Office Order,AST,EMP0121,2026-11-27,2026-12-15,Archived,Internal,AST/2026/0114
+DOC00115,Research data access request — file 115,Memo,FIN,EMP0126,2026-05-06,2026-05-16,Filed,Internal,FIN/2026/0115
+DOC00116,Equipment service request — file 116,Circular,COMP,EMP0131,2026-02-06,2026-02-09,Filed,Internal,COMP/2026/0116
+DOC00117,Equipment service request — file 117,Report,OBS,EMP0136,2026-07-27,2026-07-30,Filed,Internal,OBS/2026/0117
+DOC00118,Research data access request — file 118,Agreement,ADM,EMP0141,2026-09-29,2026-10-11,In Review,Internal,ADM/2026/0118
+DOC00119,Vendor invoice query — file 119,Minutes,INS,EMP0146,2026-09-05,2026-09-08,Filed,Internal,INS/2026/0119
+DOC00120,Conference participation approval — file 120,Office Order,AST,EMP0001,2026-05-23,2026-06-04,Filed,Internal,AST/2026/0120
+DOC00121,Research data access request — file 121,Memo,FIN,EMP0006,2026-10-24,2026-11-06,Archived,Internal,FIN/2026/0121
+DOC00122,Policy clarification — file 122,Circular,COMP,EMP0011,2026-03-07,2026-03-14,In Review,Internal,COMP/2026/0122
+DOC00123,Archive retrieval request — file 123,Report,OBS,EMP0016,2026-08-10,2026-09-08,Filed,Internal,OBS/2026/0123
+DOC00124,Equipment service request — file 124,Agreement,ADM,EMP0021,2026-10-04,2026-10-06,Filed,Internal,ADM/2026/0124
+DOC00125,Archive retrieval request — file 125,Minutes,INS,EMP0026,2026-11-17,2026-12-11,Filed,Internal,INS/2026/0125
+DOC00126,Equipment service request — file 126,Office Order,LIB,EMP0031,2026-06-01,2026-06-22,Pending,Internal,LIB/2026/0126
+DOC00127,Travel settlement query — file 127,Memo,ENG,EMP0036,2026-05-24,2026-06-05,Filed,Internal,ENG/2026/0127
+DOC00128,Facilities maintenance — file 128,Circular,AST,EMP0041,2026-10-10,2026-10-20,In Review,Internal,AST/2026/0128
+DOC00129,Vendor invoice query — file 129,Report,FIN,EMP0046,2026-11-19,2026-11-27,Filed,Internal,FIN/2026/0129
+DOC00130,Meeting invitation — file 130,Agreement,COMP,EMP0051,2026-01-07,2026-01-10,Filed,Internal,COMP/2026/0130
+DOC00131,Travel settlement query — file 131,Minutes,OBS,EMP0056,2026-03-05,2026-03-17,In Review,Internal,OBS/2026/0131
+DOC00132,Meeting invitation — file 132,Office Order,ADM,EMP0061,2026-06-08,2026-06-17,Pending,Internal,ADM/2026/0132
+DOC00133,Travel settlement query — file 133,Memo,INS,EMP0066,2026-08-11,2026-08-29,Pending,Internal,INS/2026/0133
+DOC00134,Facilities maintenance — file 134,Circular,LIB,EMP0071,2026-07-18,2026-08-08,In Review,Internal,LIB/2026/0134
+DOC00135,Vendor invoice query — file 135,Report,ENG,EMP0076,2026-05-16,2026-06-11,Filed,Internal,ENG/2026/0135
+DOC00136,Conference participation approval — file 136,Agreement,AST,EMP0081,2026-08-20,2026-09-07,In Review,Internal,AST/2026/0136
+DOC00137,Facilities maintenance — file 137,Minutes,FIN,EMP0086,2026-02-09,2026-02-25,Pending,Internal,FIN/2026/0137
+DOC00138,Travel settlement query — file 138,Office Order,COMP,EMP0091,2026-06-20,2026-07-19,Filed,Internal,COMP/2026/0138
+DOC00139,Meeting invitation — file 139,Memo,OBS,EMP0096,2026-06-20,2026-06-24,Filed,Internal,OBS/2026/0139
+DOC00140,Research data access request — file 140,Circular,ADM,EMP0101,2026-05-15,2026-05-18,Filed,Internal,ADM/2026/0140
+DOC00141,Publication dispatch — file 141,Report,INS,EMP0106,2026-06-09,2026-06-22,In Review,Internal,INS/2026/0141
+DOC00142,Meeting invitation — file 142,Agreement,LIB,EMP0111,2026-08-06,2026-09-01,In Review,Internal,LIB/2026/0142
+DOC00143,Vendor invoice query — file 143,Minutes,ENG,EMP0116,2026-06-06,2026-06-10,Filed,Internal,ENG/2026/0143
+DOC00144,Equipment service request — file 144,Office Order,AST,EMP0121,2026-02-07,2026-02-18,Pending,Internal,AST/2026/0144
+DOC00145,Conference participation approval — file 145,Memo,FIN,EMP0126,2026-09-02,2026-09-19,In Review,Internal,FIN/2026/0145
+DOC00146,Research data access request — file 146,Circular,COMP,EMP0131,2026-10-15,2026-11-12,Pending,Internal,COMP/2026/0146
+DOC00147,Meeting invitation — file 147,Report,OBS,EMP0136,2026-11-05,2026-11-29,Filed,Internal,OBS/2026/0147
+DOC00148,Facilities maintenance — file 148,Agreement,ADM,EMP0141,2026-11-28,2026-12-14,Pending,Internal,ADM/2026/0148
+DOC00149,Equipment service request — file 149,Minutes,INS,EMP0146,2026-08-15,2026-08-30,Archived,Internal,INS/2026/0149
+DOC00150,Publication dispatch — file 150,Office Order,AST,EMP0001,2026-06-24,2026-07-05,In Review,Internal,AST/2026/0150
+DOC00151,Meeting invitation — file 151,Memo,FIN,EMP0006,2026-05-16,2026-06-12,Filed,Internal,FIN/2026/0151
+DOC00152,Travel settlement query — file 152,Circular,COMP,EMP0011,2026-04-20,2026-04-24,Filed,Internal,COMP/2026/0152
+DOC00153,Research data access request — file 153,Report,OBS,EMP0016,2026-08-02,2026-08-19,In Review,Internal,OBS/2026/0153
+DOC00154,Publication dispatch — file 154,Agreement,ADM,EMP0021,2026-08-07,2026-08-14,Archived,Internal,ADM/2026/0154
+DOC00155,Vendor invoice query — file 155,Minutes,INS,EMP0026,2026-11-27,2026-12-16,Filed,Internal,INS/2026/0155
+DOC00156,Facilities maintenance — file 156,Office Order,LIB,EMP0031,2026-11-21,2026-11-29,Pending,Internal,LIB/2026/0156
+DOC00157,Publication dispatch — file 157,Memo,ENG,EMP0036,2026-01-21,2026-02-02,In Review,Internal,ENG/2026/0157
+DOC00158,Publication dispatch — file 158,Circular,AST,EMP0041,2026-02-06,2026-03-05,Filed,Internal,AST/2026/0158
+DOC00159,Vendor invoice query — file 159,Report,FIN,EMP0046,2026-12-01,2026-12-30,Filed,Internal,FIN/2026/0159
+DOC00160,Research data access request — file 160,Agreement,COMP,EMP0051,2026-10-11,2026-10-19,Filed,Internal,COMP/2026/0160
+DOC00161,Equipment service request — file 161,Minutes,OBS,EMP0056,2026-09-24,2026-09-29,Filed,Internal,OBS/2026/0161
+DOC00162,Research data access request — file 162,Office Order,ADM,EMP0061,2026-01-28,2026-02-03,In Review,Internal,ADM/2026/0162
+DOC00163,Research data access request — file 163,Memo,INS,EMP0066,2026-05-26,2026-06-20,Filed,Internal,INS/2026/0163
+DOC00164,Meeting invitation — file 164,Circular,LIB,EMP0071,2026-07-29,2026-08-05,In Review,Internal,LIB/2026/0164
+DOC00165,Vendor invoice query — file 165,Report,ENG,EMP0076,2026-07-19,2026-07-25,In Review,Internal,ENG/2026/0165
+DOC00166,Facilities maintenance — file 166,Agreement,AST,EMP0081,2026-03-07,2026-04-01,Pending,Internal,AST/2026/0166
+DOC00167,Policy clarification — file 167,Minutes,FIN,EMP0086,2026-03-06,2026-03-27,Filed,Internal,FIN/2026/0167
+DOC00168,Vendor invoice query — file 168,Office Order,COMP,EMP0091,2026-08-24,2026-09-03,Pending,Internal,COMP/2026/0168
+DOC00169,Equipment service request — file 169,Memo,OBS,EMP0096,2026-01-27,2026-02-14,Filed,Internal,OBS/2026/0169
+DOC00170,Travel settlement query — file 170,Circular,ADM,EMP0101,2026-09-05,2026-09-18,In Review,Internal,ADM/2026/0170
+DOC00171,Research data access request — file 171,Report,INS,EMP0106,2026-02-24,2026-03-12,Pending,Internal,INS/2026/0171
+DOC00172,Equipment service request — file 172,Agreement,LIB,EMP0111,2026-02-08,2026-03-06,Filed,Internal,LIB/2026/0172
+DOC00173,Facilities maintenance — file 173,Minutes,ENG,EMP0116,2026-02-10,2026-03-06,Pending,Internal,ENG/2026/0173
+DOC00174,Equipment service request — file 174,Office Order,AST,EMP0121,2026-01-08,2026-02-03,Filed,Internal,AST/2026/0174
+DOC00175,Vendor invoice query — file 175,Memo,FIN,EMP0126,2026-04-11,2026-04-26,Filed,Internal,FIN/2026/0175
+DOC00176,Publication dispatch — file 176,Circular,COMP,EMP0131,2026-08-29,2026-09-16,Filed,Internal,COMP/2026/0176
+DOC00177,Archive retrieval request — file 177,Report,OBS,EMP0136,2026-07-03,2026-07-27,In Review,Internal,OBS/2026/0177
+DOC00178,Meeting invitation — file 178,Agreement,ADM,EMP0141,2026-10-15,2026-11-01,Filed,Internal,ADM/2026/0178
+DOC00179,Conference participation approval — file 179,Minutes,INS,EMP0146,2026-11-20,2026-11-27,In Review,Internal,INS/2026/0179
+DOC00180,Archive retrieval request — file 180,Office Order,AST,EMP0001,2026-01-23,2026-02-15,Archived,Internal,AST/2026/0180
+DOC00181,Research data access request — file 181,Memo,FIN,EMP0006,2026-04-18,2026-04-23,In Review,Internal,FIN/2026/0181
+DOC00182,Meeting invitation — file 182,Circular,COMP,EMP0011,2026-09-20,2026-10-10,Filed,Internal,COMP/2026/0182
+DOC00183,Research data access request — file 183,Report,OBS,EMP0016,2026-07-10,2026-07-17,Filed,Internal,OBS/2026/0183
+DOC00184,Travel settlement query — file 184,Agreement,ADM,EMP0021,2026-05-04,2026-06-02,Archived,Internal,ADM/2026/0184
+DOC00185,Meeting invitation — file 185,Minutes,INS,EMP0026,2026-08-03,2026-08-10,Filed,Internal,INS/2026/0185
+DOC00186,Meeting invitation — file 186,Office Order,LIB,EMP0031,2026-01-10,2026-01-19,Pending,Internal,LIB/2026/0186
+DOC00187,Facilities maintenance — file 187,Memo,ENG,EMP0036,2026-11-20,2026-12-16,Filed,Internal,ENG/2026/0187
+DOC00188,Travel settlement query — file 188,Circular,AST,EMP0041,2026-05-18,2026-06-14,Archived,Internal,AST/2026/0188
+DOC00189,Equipment service request — file 189,Report,FIN,EMP0046,2026-07-15,2026-08-06,Filed,Internal,FIN/2026/0189
+DOC00190,Vendor invoice query — file 190,Agreement,COMP,EMP0051,2026-02-10,2026-02-24,Pending,Internal,COMP/2026/0190
+DOC00191,Facilities maintenance — file 191,Minutes,OBS,EMP0056,2026-11-15,2026-11-18,Filed,Internal,OBS/2026/0191
+DOC00192,Travel settlement query — file 192,Office Order,ADM,EMP0061,2026-03-26,2026-03-31,In Review,Internal,ADM/2026/0192
+DOC00193,Archive retrieval request — file 193,Memo,INS,EMP0066,2026-11-18,2026-12-08,Filed,Internal,INS/2026/0193
+DOC00194,Publication dispatch — file 194,Circular,LIB,EMP0071,2026-07-18,2026-08-11,Pending,Internal,LIB/2026/0194
+DOC00195,Meeting invitation — file 195,Report,ENG,EMP0076,2026-04-10,2026-04-18,Filed,Internal,ENG/2026/0195
+DOC00196,Conference participation approval — file 196,Agreement,AST,EMP0081,2026-08-03,2026-08-27,Pending,Internal,AST/2026/0196
+DOC00197,Policy clarification — file 197,Minutes,FIN,EMP0086,2026-05-16,2026-06-15,Filed,Internal,FIN/2026/0197
+DOC00198,Equipment service request — file 198,Office Order,COMP,EMP0091,2026-03-06,2026-03-11,Filed,Internal,COMP/2026/0198
+DOC00199,Travel settlement query — file 199,Memo,OBS,EMP0096,2026-03-21,2026-03-31,In Review,Internal,OBS/2026/0199
+DOC00200,Facilities maintenance — file 200,Circular,ADM,EMP0101,2026-10-07,2026-10-27,Filed,Internal,ADM/2026/0200
+DOC00201,Conference participation approval — file 201,Report,INS,EMP0106,2026-03-06,2026-03-11,Archived,Internal,INS/2026/0201
+DOC00202,Vendor invoice query — file 202,Agreement,LIB,EMP0111,2026-12-03,2026-12-08,Filed,Internal,LIB/2026/0202
+DOC00203,Facilities maintenance — file 203,Minutes,ENG,EMP0116,2026-04-11,2026-04-16,Filed,Internal,ENG/2026/0203
+DOC00204,Vendor invoice query — file 204,Office Order,AST,EMP0121,2026-02-16,2026-03-15,Archived,Internal,AST/2026/0204
+DOC00205,Meeting invitation — file 205,Memo,FIN,EMP0126,2026-08-24,2026-09-10,Archived,Internal,FIN/2026/0205
+DOC00206,Vendor invoice query — file 206,Circular,COMP,EMP0131,2026-07-03,2026-07-30,In Review,Internal,COMP/2026/0206
+DOC00207,Facilities maintenance — file 207,Report,OBS,EMP0136,2026-07-04,2026-07-13,Pending,Internal,OBS/2026/0207
+DOC00208,Facilities maintenance — file 208,Agreement,ADM,EMP0141,2026-03-26,2026-04-07,Archived,Internal,ADM/2026/0208
+DOC00209,Publication dispatch — file 209,Minutes,INS,EMP0146,2026-08-16,2026-08-29,In Review,Internal,INS/2026/0209
+DOC00210,Archive retrieval request — file 210,Office Order,AST,EMP0001,2026-07-19,2026-07-26,Filed,Internal,AST/2026/0210
+DOC00211,Travel settlement query — file 211,Memo,FIN,EMP0006,2026-04-01,2026-04-22,Pending,Internal,FIN/2026/0211
+DOC00212,Travel settlement query — file 212,Circular,COMP,EMP0011,2026-11-15,2026-11-30,Pending,Internal,COMP/2026/0212
+DOC00213,Travel settlement query — file 213,Report,OBS,EMP0016,2026-08-23,2026-09-04,Filed,Internal,OBS/2026/0213
+DOC00214,Equipment service request — file 214,Agreement,ADM,EMP0021,2026-04-03,2026-04-21,Filed,Internal,ADM/2026/0214
+DOC00215,Meeting invitation — file 215,Minutes,INS,EMP0026,2026-03-25,2026-04-09,Filed,Internal,INS/2026/0215
+DOC00216,Facilities maintenance — file 216,Office Order,LIB,EMP0031,2026-10-06,2026-10-19,Filed,Internal,LIB/2026/0216
+DOC00217,Publication dispatch — file 217,Memo,ENG,EMP0036,2026-04-26,2026-04-30,Filed,Internal,ENG/2026/0217
+DOC00218,Travel settlement query — file 218,Circular,AST,EMP0041,2026-03-09,2026-03-12,In Review,Internal,AST/2026/0218
+DOC00219,Policy clarification — file 219,Report,FIN,EMP0046,2026-09-22,2026-10-22,In Review,Internal,FIN/2026/0219
+DOC00220,Policy clarification — file 220,Agreement,COMP,EMP0051,2026-02-15,2026-03-10,Filed,Internal,COMP/2026/0220
+DOC00221,Meeting invitation — file 221,Minutes,OBS,EMP0056,2026-03-29,2026-04-28,Filed,Internal,OBS/2026/0221
+DOC00222,Equipment service request — file 222,Office Order,ADM,EMP0061,2026-11-08,2026-11-12,In Review,Internal,ADM/2026/0222
+DOC00223,Facilities maintenance — file 223,Memo,INS,EMP0066,2026-08-01,2026-08-31,Filed,Internal,INS/2026/0223
+DOC00224,Meeting invitation — file 224,Circular,LIB,EMP0071,2026-03-11,2026-03-23,Archived,Internal,LIB/2026/0224
+DOC00225,Archive retrieval request — file 225,Report,ENG,EMP0076,2026-06-21,2026-07-05,Pending,Internal,ENG/2026/0225
+DOC00226,Research data access request — file 226,Agreement,AST,EMP0081,2026-08-18,2026-08-30,Filed,Internal,AST/2026/0226
+DOC00227,Archive retrieval request — file 227,Minutes,FIN,EMP0086,2026-04-14,2026-05-03,Filed,Internal,FIN/2026/0227
+DOC00228,Archive retrieval request — file 228,Office Order,COMP,EMP0091,2026-08-11,2026-08-18,Filed,Internal,COMP/2026/0228
+DOC00229,Conference participation approval — file 229,Memo,OBS,EMP0096,2026-09-19,2026-10-02,Pending,Internal,OBS/2026/0229
+DOC00230,Research data access request — file 230,Circular,ADM,EMP0101,2026-06-23,2026-07-06,In Review,Internal,ADM/2026/0230
+DOC00231,Policy clarification — file 231,Report,INS,EMP0106,2026-10-12,2026-10-30,Filed,Internal,INS/2026/0231
+DOC00232,Research data access request — file 232,Agreement,LIB,EMP0111,2026-10-21,2026-11-12,In Review,Internal,LIB/2026/0232
+DOC00233,Research data access request — file 233,Minutes,ENG,EMP0116,2026-09-25,2026-10-06,In Review,Internal,ENG/2026/0233
+DOC00234,Vendor invoice query — file 234,Office Order,AST,EMP0121,2026-07-17,2026-07-29,In Review,Internal,AST/2026/0234
+DOC00235,Conference participation approval — file 235,Memo,FIN,EMP0126,2026-09-10,2026-10-05,Filed,Internal,FIN/2026/0235
+DOC00236,Publication dispatch — file 236,Circular,COMP,EMP0131,2026-03-04,2026-03-28,Filed,Internal,COMP/2026/0236
+DOC00237,Meeting invitation — file 237,Report,OBS,EMP0136,2026-07-17,2026-08-12,Archived,Internal,OBS/2026/0237
+DOC00238,Policy clarification — file 238,Agreement,ADM,EMP0141,2026-11-17,2026-12-11,In Review,Internal,ADM/2026/0238
+DOC00239,Facilities maintenance — file 239,Minutes,INS,EMP0146,2026-07-07,2026-08-01,Pending,Internal,INS/2026/0239
+DOC00240,Travel settlement query — file 240,Office Order,AST,EMP0001,2026-09-16,2026-10-03,Filed,Internal,AST/2026/0240
+DOC00241,Facilities maintenance — file 241,Memo,FIN,EMP0006,2026-08-17,2026-08-24,Archived,Internal,FIN/2026/0241
+DOC00242,Policy clarification — file 242,Circular,COMP,EMP0011,2026-01-22,2026-01-27,Filed,Internal,COMP/2026/0242
+DOC00243,Facilities maintenance — file 243,Report,OBS,EMP0016,2026-08-28,2026-09-22,Pending,Internal,OBS/2026/0243
+DOC00244,Facilities maintenance — file 244,Agreement,ADM,EMP0021,2026-11-19,2026-12-12,Filed,Internal,ADM/2026/0244
+DOC00245,Vendor invoice query — file 245,Minutes,INS,EMP0026,2026-01-18,2026-01-31,Filed,Internal,INS/2026/0245
+DOC00246,Conference participation approval — file 246,Office Order,LIB,EMP0031,2026-01-30,2026-02-23,Pending,Internal,LIB/2026/0246
+DOC00247,Travel settlement query — file 247,Memo,ENG,EMP0036,2026-09-26,2026-10-12,Filed,Internal,ENG/2026/0247
+DOC00248,Travel settlement query — file 248,Circular,AST,EMP0041,2026-06-20,2026-07-15,Filed,Internal,AST/2026/0248
+DOC00249,Archive retrieval request — file 249,Report,FIN,EMP0046,2026-11-17,2026-11-20,In Review,Internal,FIN/2026/0249
+DOC00250,Research data access request — file 250,Agreement,COMP,EMP0051,2026-01-29,2026-02-11,Pending,Internal,COMP/2026/0250
+DOC00251,Research data access request — file 251,Minutes,OBS,EMP0056,2026-09-20,2026-09-22,Filed,Internal,OBS/2026/0251
+DOC00252,Research data access request — file 252,Office Order,ADM,EMP0061,2026-05-18,2026-06-02,Filed,Internal,ADM/2026/0252
+DOC00253,Research data access request — file 253,Memo,INS,EMP0066,2026-03-19,2026-03-30,Pending,Internal,INS/2026/0253
+DOC00254,Research data access request — file 254,Circular,LIB,EMP0071,2026-01-14,2026-01-31,Archived,Internal,LIB/2026/0254
+DOC00255,Meeting invitation — file 255,Report,ENG,EMP0076,2026-01-23,2026-02-11,In Review,Internal,ENG/2026/0255
+DOC00256,Vendor invoice query — file 256,Agreement,AST,EMP0081,2026-11-26,2026-12-06,Pending,Internal,AST/2026/0256
+DOC00257,Facilities maintenance — file 257,Minutes,FIN,EMP0086,2026-04-30,2026-05-29,Archived,Internal,FIN/2026/0257
+DOC00258,Publication dispatch — file 258,Office Order,COMP,EMP0091,2026-09-23,2026-10-14,In Review,Internal,COMP/2026/0258
+DOC00259,Research data access request — file 259,Memo,OBS,EMP0096,2026-11-25,2026-12-21,Filed,Internal,OBS/2026/0259
+DOC00260,Policy clarification — file 260,Circular,ADM,EMP0101,2026-09-14,2026-10-04,Filed,Internal,ADM/2026/0260
+DOC00261,Publication dispatch — file 261,Report,INS,EMP0106,2026-01-26,2026-02-13,In Review,Internal,INS/2026/0261
+DOC00262,Policy clarification — file 262,Agreement,LIB,EMP0111,2026-11-18,2026-12-12,Filed,Internal,LIB/2026/0262
+DOC00263,Publication dispatch — file 263,Minutes,ENG,EMP0116,2026-06-24,2026-07-05,Archived,Internal,ENG/2026/0263
+DOC00264,Conference participation approval — file 264,Office Order,AST,EMP0121,2026-05-09,2026-05-24,Pending,Internal,AST/2026/0264
+DOC00265,Facilities maintenance — file 265,Memo,FIN,EMP0126,2026-02-13,2026-03-07,Filed,Internal,FIN/2026/0265
+DOC00266,Archive retrieval request — file 266,Circular,COMP,EMP0131,2026-04-07,2026-04-28,Archived,Internal,COMP/2026/0266
+DOC00267,Research data access request — file 267,Report,OBS,EMP0136,2026-01-28,2026-02-26,Filed,Internal,OBS/2026/0267
+DOC00268,Conference participation approval — file 268,Agreement,ADM,EMP0141,2026-07-01,2026-07-19,In Review,Internal,ADM/2026/0268
+DOC00269,Equipment service request — file 269,Minutes,INS,EMP0146,2026-05-12,2026-05-26,Filed,Internal,INS/2026/0269
+DOC00270,Equipment service request — file 270,Office Order,AST,EMP0001,2026-03-13,2026-03-25,Filed,Internal,AST/2026/0270
+DOC00271,Travel settlement query — file 271,Memo,FIN,EMP0006,2026-11-15,2026-12-11,Archived,Internal,FIN/2026/0271
+DOC00272,Facilities maintenance — file 272,Circular,COMP,EMP0011,2026-11-26,2026-12-07,Filed,Internal,COMP/2026/0272
+DOC00273,Conference participation approval — file 273,Report,OBS,EMP0016,2026-06-06,2026-06-27,In Review,Internal,OBS/2026/0273
+DOC00274,Facilities maintenance — file 274,Agreement,ADM,EMP0021,2026-10-19,2026-11-01,Pending,Internal,ADM/2026/0274
+DOC00275,Publication dispatch — file 275,Minutes,INS,EMP0026,2026-01-02,2026-01-07,Archived,Internal,INS/2026/0275
+DOC00276,Research data access request — file 276,Office Order,LIB,EMP0031,2026-05-31,2026-06-21,Filed,Internal,LIB/2026/0276
+DOC00277,Vendor invoice query — file 277,Memo,ENG,EMP0036,2026-06-11,2026-06-21,Filed,Internal,ENG/2026/0277
+DOC00278,Equipment service request — file 278,Circular,AST,EMP0041,2026-06-10,2026-07-09,Filed,Internal,AST/2026/0278
+DOC00279,Conference participation approval — file 279,Report,FIN,EMP0046,2026-06-12,2026-07-09,In Review,Internal,FIN/2026/0279
+DOC00280,Vendor invoice query — file 280,Agreement,COMP,EMP0051,2026-04-08,2026-04-20,Filed,Internal,COMP/2026/0280
+DOC00281,Facilities maintenance — file 281,Minutes,OBS,EMP0056,2026-12-03,2026-12-18,Pending,Internal,OBS/2026/0281
+DOC00282,Research data access request — file 282,Office Order,ADM,EMP0061,2026-01-04,2026-01-06,In Review,Internal,ADM/2026/0282
+DOC00283,Meeting invitation — file 283,Memo,INS,EMP0066,2026-10-12,2026-11-04,Archived,Internal,INS/2026/0283
+DOC00284,Travel settlement query — file 284,Circular,LIB,EMP0071,2026-06-14,2026-07-05,Archived,Internal,LIB/2026/0284
+DOC00285,Travel settlement query — file 285,Report,ENG,EMP0076,2026-11-18,2026-12-14,Filed,Internal,ENG/2026/0285
+DOC00286,Policy clarification — file 286,Agreement,AST,EMP0081,2026-02-01,2026-02-15,Pending,Internal,AST/2026/0286
+DOC00287,Publication dispatch — file 287,Minutes,FIN,EMP0086,2026-05-22,2026-05-30,Filed,Internal,FIN/2026/0287
+DOC00288,Equipment service request — file 288,Office Order,COMP,EMP0091,2026-04-10,2026-04-28,In Review,Internal,COMP/2026/0288
+DOC00289,Travel settlement query — file 289,Memo,OBS,EMP0096,2026-03-18,2026-04-04,Pending,Internal,OBS/2026/0289
+DOC00290,Policy clarification — file 290,Circular,ADM,EMP0101,2026-08-13,2026-09-04,Pending,Internal,ADM/2026/0290
+DOC00291,Travel settlement query — file 291,Report,INS,EMP0106,2026-03-25,2026-04-20,Pending,Internal,INS/2026/0291
+DOC00292,Publication dispatch — file 292,Agreement,LIB,EMP0111,2026-06-01,2026-06-19,Filed,Internal,LIB/2026/0292
+DOC00293,Travel settlement query — file 293,Minutes,ENG,EMP0116,2026-05-12,2026-05-24,Filed,Internal,ENG/2026/0293
+DOC00294,Archive retrieval request — file 294,Office Order,AST,EMP0121,2026-05-29,2026-06-28,In Review,Internal,AST/2026/0294
+DOC00295,Conference participation approval — file 295,Memo,FIN,EMP0126,2026-03-02,2026-03-06,Filed,Internal,FIN/2026/0295
+DOC00296,Publication dispatch — file 296,Circular,COMP,EMP0131,2026-09-05,2026-09-14,In Review,Internal,COMP/2026/0296
+DOC00297,Conference participation approval — file 297,Report,OBS,EMP0136,2026-05-30,2026-06-06,Filed,Internal,OBS/2026/0297
+DOC00298,Research data access request — file 298,Agreement,ADM,EMP0141,2026-10-24,2026-11-14,Filed,Internal,ADM/2026/0298
+DOC00299,Equipment service request — file 299,Minutes,INS,EMP0146,2026-02-20,2026-03-05,Archived,Internal,INS/2026/0299
+DOC00300,Publication dispatch — file 300,Office Order,AST,EMP0001,2026-10-20,2026-11-05,Filed,Internal,AST/2026/0300
